@@ -33,6 +33,256 @@
       "source": "/workflow/learn/integrations/mcp",
       "destination": "/integrations/mcp",
       "permanent": true
+    },
+    {
+      "source": "/learn/intergrations/mcp",
+      "destination": "/integrations/mcp",
+      "permanent": true
+    },
+    {
+      "source": "/learn/intergrations/make",
+      "destination": "/integrations/make",
+      "permanent": true
+    },
+    {
+      "source": "/learn/intergrations/n8n",
+      "destination": "/integrations/n8n",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/visit-node",
+      "destination": "/bot/workflow-built/node-types/visit-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/click-element-node",
+      "destination": "/bot/workflow-built/node-types/click-element-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/click-element-item-node",
+      "destination": "/bot/workflow-built/node-types/click-element-item-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/hover-element-node",
+      "destination": "/bot/workflow-built/node-types/hover-element-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/input-text-node",
+      "destination": "/bot/workflow-built/node-types/input-text-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/scroll-page-node",
+      "destination": "/bot/workflow-built/node-types/scroll-page-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/scroll-to-element-node",
+      "destination": "/bot/workflow-built/node-types/scroll-to-element-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/pagination-node",
+      "destination": "/bot/workflow-built/node-types/pagination-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/wait-node",
+      "destination": "/bot/workflow-built/node-types/wait-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/extract-data-node",
+      "destination": "/bot/workflow-built/node-types/extract-data-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/extract-data-item-node",
+      "destination": "/bot/workflow-built/node-types/extract-data-item-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/loop-node",
+      "destination": "/bot/workflow-built/node-types/loop-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/loop-list-node",
+      "destination": "/bot/workflow-built/node-types/loop-list-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/condition-node",
+      "destination": "/bot/workflow-built/node-types/condition-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/tab-operation-node",
+      "destination": "/bot/workflow-built/node-types/tab-operation-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/node-types/human-interaction-node",
+      "destination": "/bot/workflow-built/node-types/human-interaction-node",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/case-study/case-1-deep-extraction-from-list-page-to-detail-page",
+      "destination": "/bot/workflow-built/case-studies/list-to-detail",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/case-study/case-2-automatic-pagination-and-data-collection-from-multi-page-lists",
+      "destination": "/bot/workflow-built/case-studies/pagination",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/case-study/case-3-automatic-expansion-and-collection-on-long-load-more-lists",
+      "destination": "/bot/workflow-built/case-studies/load-more",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/case-study/case-4-precise-collection-from-lists-with-condition-based-filtering",
+      "destination": "/bot/workflow-built/case-studies/condition-filtering",
+      "permanent": true
+    },
+    {
+      "source": "/learn/basics/case-study/case-5-precise-scraping-with-multi-dimensional-filtering",
+      "destination": "/bot/workflow-built/case-studies/multi-dimensional-filtering",
+      "permanent": true
+    },
+    {
+      "source": "/learn/quick-start/build-your-first-data-scraper-workflow-in-5-minutes",
+      "destination": "/bot/workflow-built/build-your-first-bot",
+      "permanent": true
+    },
+    {
+      "source": "/help/authentication-and-credentials",
+      "destination": "/website-login/account-credentials",
+      "permanent": true
+    },
+    {
+      "source": "/help/billing--credits",
+      "destination": "/account-billing/billing/billing-credits",
+      "permanent": true
+    },
+    {
+      "source": "/help/integrations--apis/how-to-share-and-use-workflows-in-make-using-json-files",
+      "destination": "/integrations/guides/make-json-import-export",
+      "permanent": true
+    },
+    {
+      "source": "/help/integrations--apis/how-to-share-and-use-workflows-in-n8n-using-json-files",
+      "destination": "/integrations/guides/n8n-json-import-export",
+      "permanent": true
+    },
+    {
+      "source": "/agent-cli/quickstart",
+      "destination": "/agent-cli/quick-start",
+      "permanent": true
+    },
+    {
+      "source": "/agent-cli/install",
+      "destination": "/agent-cli/installation",
+      "permanent": true
+    },
+    {
+      "source": "/agent-cli/commands",
+      "destination": "/agent-cli/command-reference",
+      "permanent": true
+    },
+    {
+      "source": "/workflow/api-reference/tasks/run-a-workflow-create-a-task",
+      "destination": "/workflow/api-reference/tasks/run-a-bot-create-a-task",
+      "permanent": true
+    },
+    {
+      "source": "/workflow/api-reference/tasks/run-an-official-workflow-template-create-a-task",
+      "destination": "/workflow/api-reference/tasks/run-an-official-bot-template-create-a-task",
+      "permanent": true
+    },
+    {
+      "source": "/workflow/api-reference/workflows/list-workflows",
+      "destination": "/workflow/api-reference/bots/list-bots",
+      "permanent": true
+    },
+    {
+      "source": "/workflow/api-reference/workflows/retrieve-a-workflow",
+      "destination": "/workflow/api-reference/bots/retrieve-a-bot",
+      "permanent": true
+    },
+    {
+      "source": "/workflow/api-reference/workflow-templates/list-official-workflow-templates",
+      "destination": "/workflow/api-reference/bot-templates/list-official-bot-templates",
+      "permanent": true
+    },
+    {
+      "source": "/workflow/api-reference/workflow-templates/retrieve-an-official-workflow-template",
+      "destination": "/workflow/api-reference/bot-templates/retrieve-an-official-bot-template",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/tasks/run-a-workflow-create-a-task",
+      "destination": "/workflow/api-reference/tasks/run-a-bot-create-a-task",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/tasks/run-an-official-workflow-template-create-a-task",
+      "destination": "/workflow/api-reference/tasks/run-an-official-bot-template-create-a-task",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/workflows/list-workflows",
+      "destination": "/workflow/api-reference/bots/list-bots",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/workflows/retrieve-a-workflow",
+      "destination": "/workflow/api-reference/bots/retrieve-a-bot",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/workflow-templates/list-official-workflow-templates",
+      "destination": "/workflow/api-reference/bot-templates/list-official-bot-templates",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/workflow-templates/retrieve-an-official-workflow-template",
+      "destination": "/workflow/api-reference/bot-templates/retrieve-an-official-bot-template",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/tasks/list-tasks",
+      "destination": "/workflow/api-reference/tasks/list-tasks",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/tasks/cancel-a-running-task",
+      "destination": "/workflow/api-reference/tasks/cancel-a-running-task",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/tasks/resume-a-paused-task",
+      "destination": "/workflow/api-reference/tasks/resume-a-paused-task",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/tasks/retrieve-a-task-status",
+      "destination": "/workflow/api-reference/tasks/retrieve-a-task-status",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/tasks/retrieve-a-task",
+      "destination": "/workflow/api-reference/tasks/retrieve-a-task",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/regions/list-supported-proxy-regions",
+      "destination": "/workflow/api-reference/regions/list-supported-proxy-regions",
+      "permanent": true
     }
   ],
   "colors": {
